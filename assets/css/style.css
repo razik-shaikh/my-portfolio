@@ -358,6 +358,49 @@ h3{
     border-radius: 5px;
 }
 
+/* ----- EXPERIENCE & TRAINING ----- */
+.experience-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.experience-card{
+    background: var(--color-white);
+    border-radius: 20px;
+    box-shadow: 1px 8px 10px 2px var(--first-shadow-color);
+    padding: 28px;
+}
+.experience-year{
+    display: inline-block;
+    margin-bottom: 14px;
+    color: var(--text-color-third);
+    font-size: 13px;
+    font-weight: 600;
+}
+.experience-card h3{
+    margin-bottom: 6px;
+}
+.experience-card h4{
+    color: #777;
+    margin-bottom: 14px;
+}
+.experience-card p{
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+.certification-list{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 16px;
+    font-size: 13px;
+    color: #777;
+}
+.certification-list strong{
+    color: var(--text-color-second);
+}
+
 /* ----- PROJECTS BOX ----- */
 .project-container{
     display: flex;
@@ -613,6 +656,9 @@ footer{
     }
     .project-container{
         justify-content: center;
+    }
+    .experience-grid{
+        grid-template-columns: 1fr;
     }
     .project-box{
         width: 80%;
